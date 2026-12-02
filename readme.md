@@ -86,9 +86,11 @@ Prices are the lowest each company lists on its own site, checked 11 November 20
 |:--|:--|--:|
 | [Eight Sleep](https://www.eightsleep.com) | Mattress cover that cools and heats each side of the bed. | $1,999+ |
 | [Oura](https://ouraring.com) | Smart ring that tracks sleep, activity, stress and more than 50 other metrics. | $399+ |
+| [SleepCalcPro](https://sleepcalcpro.com/) | Free sleep timing calculators for bedtime, wake-up time, sleep cycle, nap, sleep debt, sleep efficiency, and by age, based on 90-minute sleep cycles. | Free |
 | [Ultrahuman](https://www.ultrahuman.com) | Titanium smart ring for sleep, recovery and heart data, with no required subscription. | $479 |
 | [WHOOP](https://www.whoop.com) | Wearable and membership covering sleep, strain, stress and heart health. | $199+/yr |
 | [Withings](https://www.withings.com) | Connected scales, blood pressure monitors and health watches. | — |
+
 
 ## AI doctors
 
