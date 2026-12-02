@@ -91,7 +91,6 @@ Prices are the lowest each company lists on its own site, checked 11 November 20
 | [WHOOP](https://www.whoop.com) | Wearable and membership covering sleep, strain, stress and heart health. | $199+/yr |
 | [Withings](https://www.withings.com) | Connected scales, blood pressure monitors and health watches. | — |
 
-
 ## AI doctors
 
 | Service | What you get | Price |
