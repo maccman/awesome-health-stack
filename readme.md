@@ -107,6 +107,7 @@ Prices are the lowest each company lists on its own site, checked 11 November 20
 |:--|:--|--:|
 | [Apple Health MCP Server](https://github.com/the-momentum/apple-health-mcp-server) | Query your Apple Health export in plain English from an AI assistant. | Free |
 | [Hale](https://hale.med) | Tracks medications and interprets labs for people with chronic conditions. | $15/mo |
+| [Marrow](https://marrowhealthapp.com/apple-health-mcp-server) | Puts your Apple Health data, meals and workouts in Claude, ChatGPT and other AI assistants, and exports it to CSV, webhooks and databases. | Free |
 | [Open Humans](https://www.openhumans.org) | Explore your own data, from genomes to GPS, and donate it to research. | Free |
 | [Open Wearables](https://github.com/the-momentum/open-wearables) | Self-hosted platform that brings wearable data together behind one API. | Free |
 | [Picardo MCP server](https://picardo.health/docs/claude) | Lets Claude and other assistants browse Picardo's blood test panels and Labcorp tests with prices, and prepare a link to order. | Free |
