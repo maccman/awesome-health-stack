@@ -49,6 +49,7 @@ Prices are the lowest each company lists on its own site, checked 11 November 20
 |:--|:--|--:|
 | [DNA Complete](https://dnacomplete.com) | Whole-genome sequencing from Nebula Genomics, with health and ancestry reports. | $245+ |
 | [Genome Computer](https://genome.computer) | Whole-genome sequencing delivered as a file bundle your AI assistant can read. | $599 |
+| [Indaga](https://indaga.ai) | Reads a raw DNA file from 23andMe, AncestryDNA, MyHeritage or FamilyTreeDNA, or a whole-genome VCF, into a cited wellness report you can connect to Claude or ChatGPT; whole-genome saliva kit in Europe. | $0+ |
 | [Level Genomics](https://levelgenomics.com) | Clinical-grade whole-genome sequencing with AI tools for exploring your data. | $599 |
 | [Picardo](https://picardo.health/guides/whole-genome-sequencing) | 30x whole-genome sequencing from a cheek swab, re-checked as research is published, with the report in the app. | $599 |
 | [SelfDecode](https://selfdecode.com) | DNA-based reports on health predispositions, with diet, supplement and lifestyle recommendations. | $99+ |
